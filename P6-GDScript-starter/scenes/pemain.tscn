@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://gndlioabrpjj"]
+
+[ext_resource type="Script" uid="uid://jrurl8biv4db" path="res://scenes/pemain.gd" id="1_26toh"]
+[ext_resource type="Texture2D" uid="uid://jv7c2kpamukw" path="res://assets/pemain.png" id="1_q65nn"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_y3a12"]
+radius = 24.0
+height = 64.0
+
+[node name="pemain" type="CharacterBody2D" unique_id=1577085830]
+collision_layer = 2
+script = ExtResource("1_26toh")
+
+[node name="Pemain" type="Sprite2D" parent="." unique_id=2128849537]
+visibility_layer = 2
+texture = ExtResource("1_q65nn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=372391899]
+shape = SubResource("CapsuleShape2D_y3a12")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1374142342]
+limit_left = 0
+limit_top = 0
+limit_right = 1600
+limit_bottom = 720
+position_smoothing_enabled = true

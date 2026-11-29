@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://gkpt6kxljr2d"]
+
+[ext_resource type="PackedScene" uid="uid://gndlioabrpjj" path="res://scenes/pemain.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://rp8p1tsxuiej" path="res://scenes/platform.tscn" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://m8djy2tih6rd" path="res://koin.tscn" id="3_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://doxhwkt44u5si" path="res://hud.tscn" id="4_tbgi4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y3a12"]
+size = Vector2(1600, 80)
+
+[node name="koin" type="Node2D" unique_id=881137016]
+
+[node name="pemain" parent="." unique_id=1577085830 instance=ExtResource("1_o5qli")]
+position = Vector2(200, 580)
+
+[node name="dunia" type="Node2D" parent="." unique_id=594958008]
+
+[node name="lantai" type="StaticBody2D" parent="dunia" unique_id=710619332]
+position = Vector2(800, 680)
+
+[node name="ColorRect" type="ColorRect" parent="dunia/lantai" unique_id=1531833333]
+offset_left = -800.0
+offset_top = -40.0
+offset_right = 800.0
+offset_bottom = 40.0
+color = Color(0.9681068, 0.91031927, 0.8483424, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="dunia/lantai" unique_id=1659848364]
+shape = SubResource("RectangleShape2D_y3a12")
+
+[node name="Platform" parent="dunia" unique_id=1828871209 instance=ExtResource("2_0wfyh")]
+position = Vector2(600, 520)
+
+[node name="Platform2" parent="dunia" unique_id=549960553 instance=ExtResource("2_0wfyh")]
+position = Vector2(1000, 400)
+
+[node name="Koin1" parent="." unique_id=166214903 instance=ExtResource("3_jyhfs")]
+position = Vector2(350, 600)
+
+[node name="koin2" parent="." unique_id=1067235349 instance=ExtResource("3_jyhfs")]
+position = Vector2(550, 470)
+
+[node name="koin3" parent="." unique_id=1430390782 instance=ExtResource("3_jyhfs")]
+position = Vector2(950, 350)
+
+[node name="HUD" parent="." unique_id=1885232178 instance=ExtResource("4_tbgi4")]

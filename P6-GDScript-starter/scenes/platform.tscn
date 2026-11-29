@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://rp8p1tsxuiej"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y3a12"]
+size = Vector2(300, 30)
+
+[node name="Platform" type="StaticBody2D" unique_id=1828871209]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=51758064]
+shape = SubResource("RectangleShape2D_y3a12")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1743496954]
+offset_left = -150.0
+offset_top = -15.0
+offset_right = 150.0
+offset_bottom = 15.0
+color = Color(0.9392929, 0.9438928, 0.5359119, 1)

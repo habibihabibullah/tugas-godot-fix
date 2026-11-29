@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://doxhwkt44u5si"]
+
+[ext_resource type="Script" uid="uid://cr4d7qt1vcflk" path="res://hud.gd" id="1_37p78"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1885232178]
+script = ExtResource("1_37p78")
+
+[node name="SkorLabel" type="Label" parent="." unique_id=1270127082]
+unique_name_in_owner = true
+offset_left = 24.0
+offset_top = 16.0
+offset_right = 77.0
+offset_bottom = 39.0
+theme_override_font_sizes/font_size = 32
+text = "Koin: 0"
